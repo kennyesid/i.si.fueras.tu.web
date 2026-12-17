@@ -1,0 +1,23 @@
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --color-brand-dark: #171a20;
+  --color-brand-gray: #393c41;
+  --color-brand-light: #f4f4f4;
+  --color-brand-blue: #3e6ae1;
+  --color-navy-header: #052A3D;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  color: var(--color-brand-dark);
+  background-color: #ffffff;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
