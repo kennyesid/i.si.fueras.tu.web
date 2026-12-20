@@ -7,10 +7,11 @@ const profileDbService = new DatabaseService<UserProfile>("profiles", groupId, t
 
 export class UsersService {
   static async getProfileByEmail(email: string): Promise<UserProfile | null> {
-    try {
-      return await profileDbService.getByField("email", email);
-    } catch {
-      return null;
-    }
+    return null;
+    // try {
+    //   return await profileDbService.getByField("email", email);
+    // } catch {
+    //   return null;
+    // }
   }
 }
