@@ -21,6 +21,14 @@ export interface VoucherMetricDetail {
   updatedAt?: string;
 }
 
+export interface imageArray {
+  id?: number;
+  name?: string;
+  description?: string;
+  imageUrl?: string;
+  imageHOver?: string;
+}
+
 export interface VoucherProgram {
   id: number;
   slug: string;
@@ -29,7 +37,10 @@ export interface VoucherProgram {
   badgeLabel: string;
   categoryId: number;
   category: "health" | "food" | "education" | "commerce";
+  typeVisual?: string | null; 
+  typeCarousel?: string | null;
   imageUrl: string;
+  imageUrlArray?: imageArray[] | null;
   mobileImageUrl?: string | null;
   theme: "light" | "dark";
   primaryCta: string;

@@ -17,6 +17,88 @@ export const LATAM_PILLAR_SHOWCASE_DATA: VoucherProgram[] = [
     category: "commerce",
     imageUrl:
       "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=2000&q=85",
+    imageUrlArray:[
+  {
+    id: 1,
+    name: "Ayuda Directa Trazable",
+    description:
+      "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
+    imageUrl:
+      "./images/portal/help_01.jpg",
+    imageHOver:
+      "./images/portal/help_convert_01.jpg",
+  },
+  {
+    id: 2,
+    name: "Ayuda Directa Trazable",
+    description:
+      "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
+    imageUrl:
+      "./images/portal/help_02.jpg",
+    imageHOver:
+      "./images/portal/help_convert_02.jpg",
+  },
+  {
+    id: 3,
+    name: "Ayuda Directa Trazable",
+    description:
+      "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
+    imageUrl:
+      "./images/portal/help_03.jpg",
+    imageHOver:
+      "./images/portal/help_convert_03.jpg",
+  },
+  {
+    id: 4,
+    name: "Ayuda Directa Trazable",
+    description:
+      "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
+    imageUrl:
+      "./images/portal/help_04.jpg",
+    imageHOver:
+      "./images/portal/help_convert_04.jpg",
+  },
+  {
+    id: 5,
+    name: "Ayuda Directa Trazable",
+    description:
+      "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
+    imageUrl:
+      "./images/portal/help_01.jpg",
+    imageHOver:
+      "./images/portal/help_convert_01.jpg",
+  },
+  {
+    id: 6,
+    name: "Ayuda Directa Trazable",
+    description:
+      "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
+    imageUrl:
+      "./images/portal/help_02.jpg",
+    imageHOver:
+      "./images/portal/help_convert_02.jpg",
+  },
+  {
+    id: 7,
+    name: "Ayuda Directa Trazable",
+    description:
+      "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
+    imageUrl:
+      "./images/portal/help_03.jpg",
+    imageHOver:
+      "./images/portal/help_convert_03.jpg",
+  },
+{
+    id: 8,
+    name: "Ayuda Directa Trazable",
+    description:
+      "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
+    imageUrl:
+      "./images/portal/help_04.jpg",
+    imageHOver:
+      "./images/portal/help_convert_04.jpg",
+  }
+    ],
     mobileImageUrl: null,
     theme: "light",
     primaryCta: "Simular Aporte Trazable",
