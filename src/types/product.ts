@@ -26,6 +26,7 @@ export interface imageArray {
   name?: string;
   description?: string;
   imageUrl?: string;
+  imageHover?: string;
   imageHOver?: string;
 }
 

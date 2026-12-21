@@ -6,6 +6,7 @@ import { HeroSection } from "./HeroSection";
 import { ResponsiveModal } from "@/components/modal/ResponsiveModal";
 import { VoucherModalForm } from "@/components/forms/VoucherModalForm";
 import { useUiStore } from "@/stores/ui.store";
+import { MultipleLineCarousel } from "./MultipleLineCarousel";
 
 export function LatamLandingExperience() {
   const { programs } = useVoucherPrograms();
@@ -33,12 +34,22 @@ export function LatamLandingExperience() {
   return (
     <div className="w-full">
       {programs.map((program, index) => (
-        <HeroSection
-          key={program.id}
-          program={program}
-          isFirst={index === 0}
-          nextSectionId={programs[index + 1]?.slug}
-        />
+        program.typeVisual === "multiple" &&
+        program.typeCarousel === "line" ? (
+          <MultipleLineCarousel
+            key={program.id}
+            program={program}
+            isFirst={index === 0}
+            nextSectionId={programs[index + 1]?.slug}
+          />
+        ) : (
+          <HeroSection
+            key={program.id}
+            program={program}
+            isFirst={index === 0}
+            nextSectionId={programs[index + 1]?.slug}
+          />
+        )
       ))}
 
       <ResponsiveModal

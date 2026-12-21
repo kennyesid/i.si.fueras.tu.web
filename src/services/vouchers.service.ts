@@ -15,6 +15,8 @@ export const LATAM_PILLAR_SHOWCASE_DATA: VoucherProgram[] = [
     badgeLabel: "14º Premios #LatamDigital • Cierre 20 Dic 2026",
     categoryId: 1,
     category: "commerce",
+    typeVisual: "multiple",
+    typeCarousel: "line",
     imageUrl:
       "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=2000&q=85",
     imageUrlArray:[
@@ -24,9 +26,9 @@ export const LATAM_PILLAR_SHOWCASE_DATA: VoucherProgram[] = [
     description:
       "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
     imageUrl:
-      "./images/portal/help_01.jpg",
-    imageHOver:
-      "./images/portal/help_convert_01.jpg",
+      "./images/portal/help_02.jpg",
+    imageHover:
+      "./images/portal/help_convert_02.jpeg",
   },
   {
     id: 2,
@@ -34,9 +36,9 @@ export const LATAM_PILLAR_SHOWCASE_DATA: VoucherProgram[] = [
     description:
       "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
     imageUrl:
-      "./images/portal/help_02.jpg",
-    imageHOver:
-      "./images/portal/help_convert_02.jpg",
+      "./images/portal/help_03.jpg",
+    imageHover:
+      "./images/portal/help_convert_03.jpeg",
   },
   {
     id: 3,
@@ -44,9 +46,9 @@ export const LATAM_PILLAR_SHOWCASE_DATA: VoucherProgram[] = [
     description:
       "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
     imageUrl:
-      "./images/portal/help_03.jpg",
-    imageHOver:
-      "./images/portal/help_convert_03.jpg",
+      "./images/portal/help_08.png",
+    imageHover:
+      "./images/portal/help_convert_08.jpeg",
   },
   {
     id: 4,
@@ -54,9 +56,9 @@ export const LATAM_PILLAR_SHOWCASE_DATA: VoucherProgram[] = [
     description:
       "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
     imageUrl:
-      "./images/portal/help_04.jpg",
-    imageHOver:
-      "./images/portal/help_convert_04.jpg",
+      "./images/portal/help_05.jpg",
+    imageHover:
+      "./images/portal/help_convert_05.jpeg",
   },
   {
     id: 5,
@@ -65,7 +67,7 @@ export const LATAM_PILLAR_SHOWCASE_DATA: VoucherProgram[] = [
       "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
     imageUrl:
       "./images/portal/help_01.jpg",
-    imageHOver:
+    imageHover:
       "./images/portal/help_convert_01.jpg",
   },
   {
@@ -75,7 +77,7 @@ export const LATAM_PILLAR_SHOWCASE_DATA: VoucherProgram[] = [
       "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
     imageUrl:
       "./images/portal/help_02.jpg",
-    imageHOver:
+    imageHover:
       "./images/portal/help_convert_02.jpg",
   },
   {
@@ -85,7 +87,7 @@ export const LATAM_PILLAR_SHOWCASE_DATA: VoucherProgram[] = [
       "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
     imageUrl:
       "./images/portal/help_03.jpg",
-    imageHOver:
+    imageHover:
       "./images/portal/help_convert_03.jpg",
   },
 {
@@ -95,7 +97,7 @@ export const LATAM_PILLAR_SHOWCASE_DATA: VoucherProgram[] = [
       "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
     imageUrl:
       "./images/portal/help_04.jpg",
-    imageHOver:
+    imageHover:
       "./images/portal/help_convert_04.jpg",
   }
     ],
