@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import type { VoucherProgram, imageArray } from "@/types";
 
@@ -24,6 +24,24 @@ export function MultipleLineCarousel({
     images.slice(index * 4, index * 4 + 4)
   );
 
+  useEffect(() => {
+    if (pages.length < 2) return;
+
+    const configuredSeconds = Number(
+      process.env.NEXT_PUBLIC_CAROUSEL_INTERVAL_SECONDS
+    );
+    const intervalSeconds =
+      Number.isFinite(configuredSeconds) && configuredSeconds > 0
+        ? configuredSeconds
+        : 10;
+
+    const intervalId = window.setInterval(() => {
+      setActivePage((currentPage) => (currentPage + 1) % pages.length);
+    }, intervalSeconds * 1000);
+
+    return () => window.clearInterval(intervalId);
+  }, [pages.length]);
+
   const goToPage = (index: number) => {
     if (!pages.length) return;
     setActivePage((index + pages.length) % pages.length);
@@ -34,20 +52,24 @@ export function MultipleLineCarousel({
       id={program.slug}
       className="relative h-[100dvh] w-full snap-start overflow-hidden bg-[#f5f5f2]"
     >
-      <header className="absolute inset-x-0 top-0 z-30 bg-gradient-to-b from-black/70 via-black/35 to-transparent px-4 pb-12 pt-6 text-center text-white sm:px-8 sm:pt-8">
-        {program.badgeLabel && (
-          <p className="mb-1 text-xs font-semibold uppercase tracking-[0.2em] text-white/85">
-            {program.badgeLabel}
-          </p>
-        )}
-        <h2 className="text-3xl font-semibold tracking-tight drop-shadow-lg sm:text-5xl">
-          {program.title}
-        </h2>
-        {program.subtitle && (
-          <p className="mx-auto mt-2 max-w-3xl text-sm leading-relaxed text-white/95 drop-shadow-md sm:text-lg">
-            {program.subtitle}
-          </p>
-        )}
+      <header className="pointer-events-none absolute inset-0 z-30 flex items-center justify-center bg-black/15 px-4 text-center text-white sm:px-8">
+        <div className="mx-auto w-full max-w-4xl">
+          {program.badgeLabel && (
+            <p className="mb-3 inline-flex rounded-full border border-white/35 bg-[#00509d]/50 px-4 py-1.5 text-[0.65rem] font-semibold uppercase tracking-[0.28em] text-white/90 backdrop-blur-sm sm:text-xs">
+              {program.badgeLabel}
+            </p>
+          )}
+          {/* fdc500    e36414 */}
+          <h2 className="text-5xl text-[#fdc500] font-black leading-[0.9] tracking-[-0.045em] [text-shadow:0_4px_28px_rgba(0,0,0,0.65)] sm:text-7xl lg:text-8xl">
+            {program.title}
+          </h2>
+          <div className="mx-auto my-5 h-1 w-20 rounded-full bg-white/90 shadow-lg" />
+          {program.subtitle && (
+            <p className="mx-auto max-w-3xl text-sm font-medium leading-relaxed text-white/95 [text-shadow:0_2px_16px_rgba(0,0,0,0.85)] sm:text-lg">
+              {program.subtitle}
+            </p>
+          )}
+        </div>
       </header>
 
       <div className="absolute inset-0 overflow-hidden">
@@ -162,16 +184,16 @@ function CarouselTile({
       <img
         src={image.imageUrl || ""}
         alt={image.name || ""}
-        className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-300 ${
+        className={`absolute inset-0 h-full w-full object-cover transition-[opacity,filter] duration-300 ${
           hovered && hoverImage ? "opacity-0" : "opacity-100"
-        }`}
+        } ${hovered ? "grayscale-0" : "grayscale"}`}
       />
       {hoverImage && (
         <img
           src={hoverImage}
           alt=""
           aria-hidden="true"
-          className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-300 ${
+          className={`absolute inset-0 h-full w-full object-cover grayscale-0 transition-opacity duration-300 ${
             hovered ? "opacity-100" : "opacity-0"
           }`}
         />

@@ -12,7 +12,7 @@ export const LATAM_PILLAR_SHOWCASE_DATA: VoucherProgram[] = [
     title: "Ayuda Directa Trazable",
     subtitle:
       "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
-    badgeLabel: "14º Premios #LatamDigital • Cierre 20 Dic 2026",
+    badgeLabel: "14º Premios #LatamDigital",
     categoryId: 1,
     category: "commerce",
     typeVisual: "multiple",
@@ -56,9 +56,9 @@ export const LATAM_PILLAR_SHOWCASE_DATA: VoucherProgram[] = [
     description:
       "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
     imageUrl:
-      "./images/portal/help_05.jpg",
+      "./images/portal/help_09.jpg",
     imageHover:
-      "./images/portal/help_convert_05.jpeg",
+      "./images/portal/help_convert_09.jpeg",
   },
   {
     id: 5,
@@ -76,9 +76,9 @@ export const LATAM_PILLAR_SHOWCASE_DATA: VoucherProgram[] = [
     description:
       "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
     imageUrl:
-      "./images/portal/help_02.jpg",
+      "./images/portal/help_06.jpg",
     imageHover:
-      "./images/portal/help_convert_02.jpg",
+      "./images/portal/help_convert_06.jpeg",
   },
   {
     id: 7,
@@ -86,9 +86,9 @@ export const LATAM_PILLAR_SHOWCASE_DATA: VoucherProgram[] = [
     description:
       "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
     imageUrl:
-      "./images/portal/help_03.jpg",
+      "./images/portal/help_01.jpg",
     imageHover:
-      "./images/portal/help_convert_03.jpg",
+      "./images/portal/help_convert_01.jpeg",
   },
 {
     id: 8,
@@ -96,9 +96,9 @@ export const LATAM_PILLAR_SHOWCASE_DATA: VoucherProgram[] = [
     description:
       "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
     imageUrl:
-      "./images/portal/help_04.jpg",
+      "./images/portal/help_05.jpg",
     imageHover:
-      "./images/portal/help_convert_04.jpg",
+      "./images/portal/help_convert_05.jpeg",
   }
     ],
     mobileImageUrl: null,
