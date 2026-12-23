@@ -41,7 +41,7 @@ export function Navbar() {
                   href={item.href}
                   className={cn(
                     "rounded-[4px] px-4 py-1.5 text-sm font-medium transition-colors",
-                    scrolled ? "hover:bg-black/5" : "hover:bg-white/15"
+                    scrolled ? "hover:bg-[#fdc500]" : "hover:bg-[#fdc500]"
                   )}
                 >
                   {item.label}
@@ -52,7 +52,7 @@ export function Navbar() {
                   href={item.href}
                   className={cn(
                     "rounded-[4px] px-4 py-1.5 text-sm font-medium transition-colors",
-                    scrolled ? "hover:bg-black/5" : "hover:bg-white/15"
+                    scrolled ? "hover:bg-[#fdc500]" : "hover:bg-[#fdc500]"
                   )}
                 >
                   {item.label}

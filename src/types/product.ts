@@ -30,6 +30,38 @@ export interface imageArray {
   imageHOver?: string;
 }
 
+export type SectionBlockType =
+  | "narrative"
+  | "cards"
+  | "catalog"
+  | "steps"
+  | "roadmap"
+  | "stats"
+  | "faq"
+  | "contact";
+
+export interface SectionBlockItem {
+  id?: number | string;
+  name?: string;
+  description?: string;
+  imageUrl?: string;
+  icon?: string;
+  value?: string;
+  label?: string;
+  action?: "donate" | "alliance" | "dossier" | string;
+}
+
+export interface SectionBlock {
+  type: SectionBlockType;
+  eyebrow?: string;
+  title?: string;
+  description?: string;
+  quote?: string;
+  note?: string;
+  tags?: string[];
+  items?: SectionBlockItem[];
+}
+
 export interface VoucherProgram {
   id: number;
   slug: string;
@@ -47,6 +79,7 @@ export interface VoucherProgram {
   primaryCta: string;
   secondaryCta: string;
   specs?: Record<string, string> | null;
+  blocks?: SectionBlock[] | null;
   sortOrder: number;
   state: boolean;
   groupId?: number;

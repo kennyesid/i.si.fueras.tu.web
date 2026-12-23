@@ -3,6 +3,7 @@
 import React, { useRef, useState } from "react";
 import { useVoucherPrograms } from "../hooks/useVoucherPrograms";
 import { HeroSection } from "./HeroSection";
+import { NarrativeSection } from "./NarrativeSection";
 import { ResponsiveModal } from "@/components/modal/ResponsiveModal";
 import { VoucherModalForm } from "@/components/forms/VoucherModalForm";
 import { useUiStore } from "@/stores/ui.store";
@@ -33,24 +34,38 @@ export function LatamLandingExperience() {
 
   return (
     <div className="w-full">
-      {programs.map((program, index) => (
-        program.typeVisual === "multiple" &&
-          program.typeCarousel === "line" ? (
-          <MultipleLineCarousel
-            key={program.id}
-            program={program}
-            isFirst={index === 0}
-            nextSectionId={programs[index + 1]?.slug}
-          />
-        ) : (
+      {programs.map((program, index) => {
+        if (program.typeVisual === "multiple" && program.typeCarousel === "line") {
+          return (
+            <MultipleLineCarousel
+              key={program.id}
+              program={program}
+              isFirst={index === 0}
+              nextSectionId={programs[index + 1]?.slug}
+            />
+          );
+        }
+
+        if (program.blocks && program.blocks.length > 0) {
+          return (
+            <NarrativeSection
+              key={program.id}
+              program={program}
+              isFirst={index === 0}
+              nextSectionId={programs[index + 1]?.slug}
+            />
+          );
+        }
+
+        return (
           <HeroSection
             key={program.id}
             program={program}
             isFirst={index === 0}
             nextSectionId={programs[index + 1]?.slug}
           />
-        )
-      ))}
+        );
+      })}
 
       <ResponsiveModal
         isOpen={Boolean(modalMode)}
