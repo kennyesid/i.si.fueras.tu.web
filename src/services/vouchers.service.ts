@@ -9,9 +9,9 @@ export const LATAM_PILLAR_SHOWCASE_DATA: VoucherProgram[] = [
   {
     id: 1,
     slug: "vales-nominativos-trazables",
-    title: "Ayuda Directa Trazable",
+    title: "¿Y si fueras tú?",
     subtitle:
-      "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
+      "Nadie sabe qué tan grande es el problema de otro hasta que lo vive. Detrás de cada mirada hay un padre y una madre que no puden dar de comer a sus hijos, un niño que calló su enfermedad por no tener dinero. Hoy puedes ser la razón por la que alguien respire tranquilo: ayudar a uno es cambiar la vida de muchos.",
     badgeLabel: "14º Premios #LatamDigital",
     categoryId: 1,
     category: "commerce",
@@ -19,87 +19,71 @@ export const LATAM_PILLAR_SHOWCASE_DATA: VoucherProgram[] = [
     typeCarousel: "line",
     imageUrl:
       "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=2000&q=85",
-    imageUrlArray:[
-  {
-    id: 1,
-    name: "Ayuda Directa Trazable",
-    description:
-      "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
-    imageUrl:
-      "./images/portal/help_02.jpg",
-    imageHover:
-      "./images/portal/help_convert_02.jpeg",
-  },
-  {
-    id: 2,
-    name: "Ayuda Directa Trazable",
-    description:
-      "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
-    imageUrl:
-      "./images/portal/help_03.jpg",
-    imageHover:
-      "./images/portal/help_convert_03.jpeg",
-  },
-  {
-    id: 3,
-    name: "Ayuda Directa Trazable",
-    description:
-      "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
-    imageUrl:
-      "./images/portal/help_08.png",
-    imageHover:
-      "./images/portal/help_convert_08.jpeg",
-  },
-  {
-    id: 4,
-    name: "Ayuda Directa Trazable",
-    description:
-      "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
-    imageUrl:
-      "./images/portal/help_09.jpg",
-    imageHover:
-      "./images/portal/help_convert_09.jpeg",
-  },
-  {
-    id: 5,
-    name: "Ayuda Directa Trazable",
-    description:
-      "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
-    imageUrl:
-      "./images/portal/help_01.jpg",
-    imageHover:
-      "./images/portal/help_convert_01.jpg",
-  },
-  {
-    id: 6,
-    name: "Ayuda Directa Trazable",
-    description:
-      "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
-    imageUrl:
-      "./images/portal/help_06.jpg",
-    imageHover:
-      "./images/portal/help_convert_06.jpeg",
-  },
-  {
-    id: 7,
-    name: "Ayuda Directa Trazable",
-    description:
-      "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
-    imageUrl:
-      "./images/portal/help_01.jpg",
-    imageHover:
-      "./images/portal/help_convert_01.jpeg",
-  },
-{
-    id: 8,
-    name: "Ayuda Directa Trazable",
-    description:
-      "Vales digitales nominativos canjeables con Cédula de Identidad en comercios aliados, sin efectivo ni intermediarios.",
-    imageUrl:
-      "./images/portal/help_05.jpg",
-    imageHover:
-      "./images/portal/help_convert_05.jpeg",
-  }
+    imageUrlArray: [
+      {
+        id: 1,
+        name: "Un futuro que empieza hoy",
+        description:
+          "Cuando extiendes la mano, no solo cambias el día de un niño: cambias su historia, la de su familia y la de su mañana. Ayudar a uno es transformar a muchos.",
+        imageUrl: "./images/portal/help_02.jpg",
+        imageHover: "./images/portal/help_convert_02.jpeg",
+      },
+      {
+        id: 2,
+        name: "El abuelo que aún sonríe",
+        description:
+          "Años de trabajo no deberían terminar en la indiferencia. Un vale de comida o medicina le devuelve la tranquilidad de saber que alguien lo vio.",
+        imageUrl: "./images/portal/help_03.jpg",
+        imageHover: "./images/portal/help_convert_03.jpeg",
+      },
+      {
+        id: 3,
+        name: "La dignidad de una madre",
+        description:
+          "Ella no pide caridad: pide una oportunidad para su hijo. Tu ayuda no solo le da alimento, le devuelve la esperanza de un futuro distinto para los dos.",
+        imageUrl: "./images/portal/help_08.png",
+        imageHover: "./images/portal/help_convert_08.jpeg",
+      },
+      {
+        id: 4,
+        name: "Una infancia que merece más",
+        description:
+          "Detrás de esa mirada hay sueños que no deberían esperar. Con tu apoyo, una niña deja de vender en la calle y empieza a vivir su infancia.",
+        imageUrl: "./images/portal/help_09.jpg",
+        imageHover: "./images/portal/help_convert_09.jpeg",
+      },
+      {
+        id: 5,
+        name: "Dos vidas, un mismo apoyo",
+        description:
+          "Ayudar a esta madre es ayudar también a su pequeño. Un solo gesto tuyo puede cambiar el presente y el futuro de una familia entera.",
+        imageUrl: "./images/portal/help_11.jpg",
+        imageHover: "./images/portal/help_convert_11.jpeg",
+      },
+      {
+        id: 6,
+        name: "La salud no debería tener precio",
+        description:
+          "Para un niño enfermo, cada día cuenta. Tu ayuda se convierte en medicinas, en descanso, en la posibilidad de volver a jugar.",
+        imageUrl: "./images/portal/help_06.jpg",
+        imageHover: "./images/portal/help_convert_06.jpeg",
+      },
+      {
+        id: 7,
+        name: "Un niño con una canasta llena de esperanza",
+        description:
+          "Él carga más de lo que su edad merece. Con tu apoyo, esa canasta deja de ser trabajo y se convierte en el camino hacia sus sueños.",
+        imageUrl: "./images/portal/help_01.jpg",
+        imageHover: "./images/portal/help_convert_01.jpeg",
+      },
+      {
+        id: 8,
+        name: "Una infancia que no debería trabajar",
+        description:
+          "Mientras otros niños juegan, él lustra zapatos para llevar algo a casa. Tu ayuda no le quita su esfuerzo: le devuelve lo que nunca debió perder, su infancia. Ayudar a uno es cambiar la vida de muchos.",
+        imageUrl: "./images/portal/help_12.jpg",
+        imageHover: "./images/portal/help_convert_12.jpeg",
+      },
     ],
     mobileImageUrl: null,
     theme: "light",
@@ -272,9 +256,9 @@ function normalizeProgram(raw: Record<string, unknown>): VoucherProgram {
     categoryId: Number(raw?.categoryId ?? raw?.category_id ?? fallback.categoryId),
     category:
       raw?.category === "health" ||
-      raw?.category === "food" ||
-      raw?.category === "education" ||
-      raw?.category === "commerce"
+        raw?.category === "food" ||
+        raw?.category === "education" ||
+        raw?.category === "commerce"
         ? raw.category
         : fallback.category,
     imageUrl:

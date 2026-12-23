@@ -35,7 +35,7 @@ export function LatamLandingExperience() {
     <div className="w-full">
       {programs.map((program, index) => (
         program.typeVisual === "multiple" &&
-        program.typeCarousel === "line" ? (
+          program.typeCarousel === "line" ? (
           <MultipleLineCarousel
             key={program.id}
             program={program}
